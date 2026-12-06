@@ -18,9 +18,9 @@ siroca［ヒーター機能付きブレンダー おうちシェフ BLENDER SM-S
 ## データ
 
 - 保存：localStorage キー `siroca-blender-recipes-v1`
-  ／お手本投入フラグ `siroca-blender-seeded-v4`（**お手本を入れかえたらこの番号を上げる**）
+  ／お手本投入フラグ `siroca-blender-seeded-v6`（**お手本を入れかえたらこの番号を上げる**）
 - 写真は 1枚1キーで別保存 `siroca-blender-photo-<id>`
-- お手本レシピ **200件**（シロカ公式サイト `siroca.co.jp` の SM-S151 用公式レシピ 36件 ＋ 公式レシピブック・定番アレンジ・離乳食・発酵・下ごしらえ等 164件）
+- お手本レシピ **210件**（シロカ公式サイト `siroca.co.jp` の SM-S151 用公式レシピ 36件 ＋ 公式レシピブック・定番アレンジ・本格カレー13件等 174件）
 
 ## ビルドと公開
 
