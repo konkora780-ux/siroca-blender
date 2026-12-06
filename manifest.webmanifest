@@ -1,6 +1,6 @@
 {
-  "name": "レコルト 自動調理ポット レシピ帳",
-  "short_name": "ポット帳",
+  "name": "シロカ おうちシェフ BLENDER レシピ帳",
+  "short_name": "ブレンダー帳",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
