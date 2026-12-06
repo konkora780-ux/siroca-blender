@@ -2,8 +2,8 @@
 
 siroca［ヒーター機能付きブレンダー おうちシェフ BLENDER SM-S151］用のレシピ帳 Web アプリ。単一 HTML。
 
-- **公開先**：https://konkora780-ux.github.io/recolte-cooking-pot/
-- **リポジトリ**：https://github.com/konkora780-ux/recolte-cooking-pot （main / public）
+- **公開先**：https://konkora780-ux.github.io/siroca-blender/
+- **リポジトリ**：https://github.com/konkora780-ux/siroca-blender （main / public）
   （※ 旧レコルト版からシロカ おうちシェフ BLENDER SM-S151 用に上書き作り変え）
 
 ## 機種の仕様（SM-S151）
